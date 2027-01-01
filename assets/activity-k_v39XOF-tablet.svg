@@ -14,28 +14,28 @@
 </style>
 <rect x="0" y="0" width="600" height="366" rx="28" fill="#1C1F15" stroke="#33372A" stroke-width="0" stroke-opacity="0"/>
 
-<text x="576" y="338" text-anchor="end" font-size="12" class="muted">Oppdatert 31. des. 2026</text><circle cx="29" cy="43" r="3.5" fill="#1C1F15" stroke="#8E8C76" stroke-width="1.5"/>
-<text x="46" y="48" font-size="14">Merge pull request #11 from SpillArena/development</text>
-<text x="46" y="66" font-size="12" class="muted">SpillArena/SipZone<tspan class="sha mono" dx="10">7dc18d3</tspan></text>
-<text x="576" y="48" text-anchor="end" font-size="12" class="muted">30. des</text>
+<text x="576" y="338" text-anchor="end" font-size="12" class="muted">Oppdatert 1. jan. 2027</text><circle cx="29" cy="43" r="3.5" fill="#1C1F15" stroke="#8E8C76" stroke-width="1.5"/>
+<text x="46" y="48" font-size="14">Merge pull request #75 from SpillArena/development</text>
+<text x="46" y="66" font-size="12" class="muted">SpillArena/SpillArena<tspan class="sha mono" dx="10">fd79c24</tspan></text>
+<text x="576" y="48" text-anchor="end" font-size="12" class="muted">31. des</text>
 <line x1="46" x2="576" y1="74.5" y2="74.5" stroke="#33372A"/><circle cx="29" cy="93" r="3.5" fill="#1C1F15" stroke="#8E8C76" stroke-width="1.5"/>
-<text x="46" y="98" font-size="14">Merge pull request #43 from SpillArena/development</text>
-<text x="46" y="116" font-size="12" class="muted">SpillArena/AtlasMaster<tspan class="sha mono" dx="10">188c226</tspan></text>
-<text x="576" y="98" text-anchor="end" font-size="12" class="muted">30. des</text>
+<text x="46" y="98" font-size="14">fix: rank ChainRoll by fewest pieces in admin and update i…</text>
+<text x="46" y="116" font-size="12" class="muted">SpillArena/SpillArena<tspan class="sha mono" dx="10">76e6db7</tspan></text>
+<text x="576" y="98" text-anchor="end" font-size="12" class="muted">31. des</text>
 <line x1="46" x2="576" y1="124.5" y2="124.5" stroke="#33372A"/><circle cx="29" cy="143" r="3.5" fill="#1C1F15" stroke="#8E8C76" stroke-width="1.5"/>
-<text x="46" y="148" font-size="14">Merge pull request #73 from SpillArena/development</text>
-<text x="46" y="166" font-size="12" class="muted">SpillArena/SpillArena<tspan class="sha mono" dx="10">24b0a29</tspan></text>
-<text x="576" y="148" text-anchor="end" font-size="12" class="muted">30. des</text>
+<text x="46" y="148" font-size="14">Merge pull request #74 from SpillArena/development</text>
+<text x="46" y="166" font-size="12" class="muted">SpillArena/SpillArena<tspan class="sha mono" dx="10">f2756ab</tspan></text>
+<text x="576" y="148" text-anchor="end" font-size="12" class="muted">31. des</text>
 <line x1="46" x2="576" y1="174.5" y2="174.5" stroke="#33372A"/><circle cx="29" cy="193" r="3.5" fill="#1C1F15" stroke="#8E8C76" stroke-width="1.5"/>
-<text x="46" y="198" font-size="14">feat(ui): liquid glass header and settings, patched depend…</text>
-<text x="46" y="216" font-size="12" class="muted">SpillArena/SipZone<tspan class="sha mono" dx="10">eb33195</tspan></text>
-<text x="576" y="198" text-anchor="end" font-size="12" class="muted">30. des</text>
+<text x="46" y="198" font-size="14">feat: redraw ChainRoll poster to match its maps</text>
+<text x="46" y="216" font-size="12" class="muted">SpillArena/SpillArena<tspan class="sha mono" dx="10">f125245</tspan></text>
+<text x="576" y="198" text-anchor="end" font-size="12" class="muted">31. des</text>
 <line x1="46" x2="576" y1="224.5" y2="224.5" stroke="#33372A"/><circle cx="29" cy="243" r="3.5" fill="#1C1F15" stroke="#8E8C76" stroke-width="1.5"/>
-<text x="46" y="248" font-size="14">feat(ui): liquid glass header and settings, patched depend…</text>
-<text x="46" y="266" font-size="12" class="muted">SpillArena/AtlasMaster<tspan class="sha mono" dx="10">8a2c2bf</tspan></text>
+<text x="46" y="248" font-size="14">feat: list ChainRoll as coming soon</text>
+<text x="46" y="266" font-size="12" class="muted">SpillArena/SpillArena<tspan class="sha mono" dx="10">9be1470</tspan></text>
 <text x="576" y="248" text-anchor="end" font-size="12" class="muted">30. des</text>
 <line x1="46" x2="576" y1="274.5" y2="274.5" stroke="#33372A"/><circle cx="29" cy="293" r="3.5" fill="#1C1F15" stroke="#8E8C76" stroke-width="1.5"/>
-<text x="46" y="298" font-size="14">chore(deps): patch known vulnerabilities</text>
-<text x="46" y="316" font-size="12" class="muted">SpillArena/SpillArena<tspan class="sha mono" dx="10">9408314</tspan></text>
+<text x="46" y="298" font-size="14">Merge pull request #11 from SpillArena/development</text>
+<text x="46" y="316" font-size="12" class="muted">SpillArena/SipZone<tspan class="sha mono" dx="10">7dc18d3</tspan></text>
 <text x="576" y="298" text-anchor="end" font-size="12" class="muted">30. des</text>
 </svg>
